@@ -32,7 +32,7 @@ A comprehensive Java-based Student Management System with authentication, CRUD o
 ## Project Structure
 
 ```
-StudentManagementSystem/
+Student-Management-System/
 ├── src/
 │   ├── model/           # Data models (User, Student, Attendance, Marks)
 │   ├── database/       # Database connection utility
@@ -57,7 +57,7 @@ StudentManagementSystem/
 
 ```bash
 git clone <repository-url>
-cd StudentManagementSystem
+cd Student-Management-System
 ```
 
 ### 2. Set Up MySQL Database
